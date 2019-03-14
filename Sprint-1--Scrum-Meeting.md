@@ -4,7 +4,7 @@ Sprint 1 – 14 th March
 
     Sethu Lakshmi -
  
-    Arthidevi Balavignesh -
+    Arthidevi Balavignesh -Working on issue no:28,Updating the class diagram.I have no impediments.
 
     Cristina Riveria Valdez -
 
