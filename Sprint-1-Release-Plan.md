@@ -1,13 +1,14 @@
 *  Stage 1 fixes
 
 **_Convert Code to MCV Pattern:_**
+M-V-C should be separate modules that are largely independent from each other
 MODEL (All our functionality classes)
 - File Manager
 - FoodItem
 - Menu
 VIEW 
 - GUIs
-CONTROLLER
+CONTROLLER: Handles the interactions between VIEW and MODEL
 - MenuController == CustomerOrderController (Due to our design)
 - OrdersManagerController
 
@@ -16,7 +17,7 @@ CONTROLLER
 - Display which staff member is working on next order
 - Display details of said Order
 
-**_`Threads:`_**
+**_`Threads:`_** in our case, the controllers might need threads.
 - One order at a time should be added to the OrderManager -> LogCustomer Orders
 - One staff member at a time can remove an object from the Queue
 
