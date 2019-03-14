@@ -1,14 +1,18 @@
 *  Stage 1 fixes
 
 **_Convert Code to MCV Pattern:_**
-M-V-C should be separate modules that are largely independent from each other
-MODEL (All our functionality classes)
+M-V-C should be separate modules that are largely independent from each other.
+
+**MODEL** (All our functionality classes)
 - File Manager
 - FoodItem
 - Menu
-VIEW 
+- etc.
+
+**VIEW** 
 - GUIs
-CONTROLLER: Handles the interactions between VIEW and MODEL
+
+**CONTROLLER**: Handles the interactions between VIEW and MODEL
 - MenuController == CustomerOrderController (Due to our design)
 - OrdersManagerController
 
@@ -23,3 +27,4 @@ CONTROLLER: Handles the interactions between VIEW and MODEL
 
 _**Log:**_
 - LOG Class implementing Singleton Pattern 
+-log and OrderManager should be connected
