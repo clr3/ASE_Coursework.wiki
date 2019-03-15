@@ -17,7 +17,7 @@ Sprint 1 – 15 th March
  
     Arthidevi Balavignesh -
 
-    Cristina Rivera Valdez -
+    Cristina Rivera Valdez - Issue #52 
 
     Armand Tene -        
     
