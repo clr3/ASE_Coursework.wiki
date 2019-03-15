@@ -2,7 +2,7 @@ Please update your current working task and impediments.
 
 Sprint 1 – 14 th March
 
-    Sethu Lakshmi -
+    Sethu Lakshmy - Organised MVC packages structure. Updated ordermanagercontroller
  
     Arthidevi Balavignesh -Working on issue no:28,Updating the class diagram.I have no impediments.
 
