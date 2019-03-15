@@ -6,7 +6,7 @@ Sprint 1 – 14 th March
  
     Arthidevi Balavignesh -Working on issue no:28,Updating the class diagram.I have no impediments.
 
-    Cristina Rivera Valdez - MVS pattern made properly.  real CustomerGUI class added to the proper branch. Merging the branches I've been working on.
+    Cristina Rivera Valdez - MVS pattern made properly.  real CustomerGUI class added to the proper branch. Merging the branches I've been working on. StaffGUI.
 
     Armand Tene -        
     
