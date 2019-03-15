@@ -6,7 +6,7 @@ Sprint 1 – 14 th March
  
     Arthidevi Balavignesh -Working on issue no:28,Updating the class diagram.I have no impediments.
 
-    Cristina Riveria Valdez - MVS pattern made properly.  real CustomerGUI class added to the proper branch.
+    Cristina Rivera Valdez - MVS pattern made properly.  real CustomerGUI class added to the proper branch.
 
     Armand Tene -        
     
@@ -17,7 +17,7 @@ Sprint 1 – 15 th March
  
     Arthidevi Balavignesh -
 
-    Cristina Riveria Valdez -
+    Cristina Rivera Valdez -
 
     Armand Tene -        
     
@@ -27,7 +27,7 @@ Sprint 1 – 16 th March
  
     Arthidevi Balavignesh -
 
-    Cristina Riveria Valdez -
+    Cristina Rivera Valdez -
 
     Armand Tene -        
 
@@ -38,7 +38,7 @@ Sprint 1 – 17 th March
  
     Arthidevi Balavignesh -
 
-    Cristina Riveria Valdez -
+    Cristina Rivera Valdez -
 
     Armand Tene -        
     
