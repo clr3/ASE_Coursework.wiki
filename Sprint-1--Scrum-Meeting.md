@@ -19,7 +19,7 @@ Sprint 1 – 15 th March
 
     Cristina Rivera Valdez - Issue #52 
 
-    Armand Tene -        
+    Armand Tene -  working on issue #41      
     
 Sprint 1 – 16 th March
 
