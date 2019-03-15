@@ -2,7 +2,7 @@ Please update your current working task and impediments.
 
 Sprint 1 – 14 th March
 
-    Sethu Lakshmy - Organised MVC packages structure. Updated ordermanagercontroller
+    Sethu Lakshmy - Organised MVC packages structure. Updated the controller class Order Manager Controller and references.
  
     Arthidevi Balavignesh -Working on issue no:28,Updating the class diagram.I have no impediments.
 
