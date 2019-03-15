@@ -15,7 +15,7 @@ Sprint 1 – 15 th March
 
     Sethu Lakshmi -
  
-    Arthidevi Balavignesh -
+    Arthidevi Balavignesh -working on issue #39 (creation of log)
 
     Cristina Rivera Valdez - Issue #52 
 
