@@ -25,7 +25,7 @@ Sprint 1 – 16 th March
 
     Sethu Lakshmi -
  
-    Arthidevi Balavignesh -
+    Arthidevi Balavignesh -creation log compeleted
 
     Cristina Rivera Valdez -
 
