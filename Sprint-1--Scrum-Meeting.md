@@ -17,7 +17,7 @@ Sprint 1 – 15 th March
  
     Arthidevi Balavignesh -working on issue #39 (creation of log)
 
-    Cristina Rivera Valdez - Issue #52 
+    Cristina Rivera Valdez - Issue #52 , 38, 63
 
     Armand Tene -  working on issue #41      
     
