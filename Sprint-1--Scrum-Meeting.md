@@ -29,7 +29,7 @@ Sprint 1 – 16 th March
 
     Cristina Rivera Valdez -
 
-    Armand Tene -        
+    Armand Tene -    working on issue 41. checked and merged staff and customer GUI.     
 
 
 Sprint 1 – 17 th March
