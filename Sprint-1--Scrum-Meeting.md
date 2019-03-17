@@ -40,5 +40,5 @@ Sprint 1 – 17 th March
 
     Cristina Rivera Valdez -
 
-    Armand Tene -        
+    Armand Tene - working on issue #41. checked and merged commits staff gui, button and thread      
     
