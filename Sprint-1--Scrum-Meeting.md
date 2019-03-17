@@ -36,7 +36,7 @@ Sprint 1 – 17 th March
 
     Sethu Lakshmi -
  
-    Arthidevi Balavignesh -
+    Arthidevi Balavignesh -working on issue #34.staff button too wide to fit in window.
 
     Cristina Rivera Valdez -
 
