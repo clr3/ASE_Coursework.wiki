@@ -13,7 +13,7 @@ Sprint 1 – 14 th March
 
 Sprint 1 – 15 th March
 
-    Sethu Lakshmi -
+    Sethu Lakshmi - Queue design and implementation. Tasks #36,#67 
  
     Arthidevi Balavignesh -working on issue #39 (creation of log)
 
@@ -23,7 +23,7 @@ Sprint 1 – 15 th March
     
 Sprint 1 – 16 th March
 
-    Sethu Lakshmi -
+    Sethu Lakshmi - Priority Queue implementation and Test Cases. Tasks #36,#67 
  
     Arthidevi Balavignesh -creation log compeleted
 
