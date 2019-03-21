@@ -4,7 +4,7 @@ Sprint2 – 18 th March
 
     Sethu Lakshmi -
  
-    Arthidevi Balavignesh -
+    Arthidevi Balavignesh -closed issue #34..modified start page GUI
 
     Cristina Riveria Valdez -
 
