@@ -4,7 +4,7 @@ Sprint2 – 18 th March
 
     Sethu Lakshmi -
  
-    Arthidevi Balavignesh -closed issue #34..modified start page GUI
+    Arthidevi Balavignesh -closed issue #34.working on staff page GUI to render the queue.
 
     Cristina Riveria Valdez -
 
@@ -15,7 +15,7 @@ Sprint2 – 19 th March
 
     Sethu Lakshmi -
  
-    Arthidevi Balavignesh -
+    Arthidevi Balavignesh -working on staff page GUI
 
     Cristina Riveria Valdez -
 
