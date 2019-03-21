@@ -1,6 +1,6 @@
 Please update your current working task and impediments.
 
-Sprint2 – 18 th March
+Sprint3 – 18 th March
 
     Sethu Lakshmi -
  
@@ -11,7 +11,7 @@ Sprint2 – 18 th March
     Armand Tene -        
     
 
-Sprint2 – 19 th March
+Sprint3 – 19 th March
 
     Sethu Lakshmi -
  
@@ -21,7 +21,7 @@ Sprint2 – 19 th March
 
     Armand Tene -    worked on report    
     
-Sprint2 – 20 th March
+Sprint3 – 20 th March
 
     Sethu Lakshmi -
  
@@ -32,7 +32,7 @@ Sprint2 – 20 th March
     Armand Tene -        
 
 
-Sprint2 – 21 th March
+Sprint3 – 21 th March
 
     Sethu Lakshmi -
  
