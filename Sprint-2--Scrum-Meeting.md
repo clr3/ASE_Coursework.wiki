@@ -19,7 +19,7 @@ Sprint2 – 19 th March
 
     Cristina Riveria Valdez -
 
-    Armand Tene -        
+    Armand Tene -    worked on report    
     
 Sprint2 – 20 th March
 
@@ -40,5 +40,5 @@ Sprint2 – 21 th March
 
     Cristina Riveria Valdez -
 
-    Armand Tene -        
+    Armand Tene -   working on Report (UML)     
     
