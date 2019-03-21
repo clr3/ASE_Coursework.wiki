@@ -25,7 +25,7 @@ Sprint2 – 20 th March
 
     Sethu Lakshmi -
  
-    Arthidevi Balavignesh -
+    Arthidevi Balavignesh -Staff GUI page is working to render the queue.Runtime controls added thru process timer button.Working on report.
 
     Cristina Riveria Valdez -
 
@@ -36,7 +36,7 @@ Sprint2 – 21 th March
 
     Sethu Lakshmi -
  
-    Arthidevi Balavignesh -
+    Arthidevi Balavignesh -Working on building report.
 
     Cristina Riveria Valdez -
 
