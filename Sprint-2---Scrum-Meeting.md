@@ -1,6 +1,6 @@
 Please update your current working task and impediments.
 
-Sprint 1 – 14 th March
+Sprint 2 – 14 th March
 
     Sethu Lakshmy - Organised MVC packages structure. Updated the controller class Order Manager Controller and references.
  
@@ -11,7 +11,7 @@ Sprint 1 – 14 th March
     Armand Tene -        
     
 
-Sprint 1 – 15 th March
+Sprint 2 – 15 th March
 
     Sethu Lakshmi - Queue design and implementation. Tasks #36,#67 
  
@@ -21,7 +21,7 @@ Sprint 1 – 15 th March
 
     Armand Tene -  working on issue #41      
     
-Sprint 1 – 16 th March
+Sprint 2 – 16 th March
 
     Sethu Lakshmi - Priority Queue implementation and Test Cases. Tasks #36,#67 
  
@@ -32,7 +32,7 @@ Sprint 1 – 16 th March
     Armand Tene -    working on issue 41. checked and merged staff and customer GUI.     
 
 
-Sprint 1 – 17 th March
+Sprint 2 – 17 th March
 
     Sethu Lakshmi -
  
